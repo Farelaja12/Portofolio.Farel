@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Editing Video - Farel</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+    <!-- ===== MENU (kalau diubah, ubah juga di semua halaman) ===== -->
+    <header>
+      <a class="logo" href="index.html">Farel<span>.</span></a>
+      <button aria-expanded="false" aria-label="Buka menu" class="menu" onclick="this.setAttribute('aria-expanded',document.querySelector('nav').classList.toggle('buka'))">☰</button>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="pengalaman.html">Pengalaman</a>
+        <a href="web-design.html">Web Design</a>
+        <a href="photography.html">Photography</a>
+        <a aria-current="page" href="video.html">Editing Video</a>
+        <a href="teknik-produksi.html">Teknik Produksi</a>
+      </nav>
+    </header>
+
+    <!-- ===== ISI HALAMAN ===== -->
+    <main>
+
+      <!-- BAGIAN ATAS: judul dan perkenalan -->
+      <section class="kepala">
+        <p class="label">Karya</p>
+        <h1>Editing Video</h1>
+        <p>Cerita yang dirangkai lewat potongan gambar.</p>
+      </section>
+      <section class="grid dua">
+
+        <!-- KARTU 1: Judul video 1 -->
+        <article class="kartu">
+          <div class="media">▶</div>
+          <div class="isi">
+            <span>Video</span>
+            <h3>Judul video 1</h3>
+            <p>Peran Anda dan software yang dipakai.</p>
+          </div>
+        </article>
+
+        <!-- KARTU 2: Judul video 2 -->
+        <article class="kartu">
+          <div class="media">▶</div>
+          <div class="isi">
+            <span>Video</span>
+            <h3>Judul video 2</h3>
+            <p>Peran Anda dan software yang dipakai.</p>
+          </div>
+        </article>
+
+        <!-- KARTU 3: Judul video 3 -->
+        <article class="kartu">
+          <div class="media">▶</div>
+          <div class="isi">
+            <span>Video</span>
+            <h3>Judul video 3</h3>
+            <p>Peran Anda dan software yang dipakai.</p>
+          </div>
+        </article>
+
+        <!-- KARTU 4: Judul video 4 -->
+        <article class="kartu">
+          <div class="media">▶</div>
+          <div class="isi">
+            <span>Video</span>
+            <h3>Judul video 4</h3>
+            <p>Peran Anda dan software yang dipakai.</p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- ===== KONTAK: ganti email@contoh.com dengan email Anda ===== -->
+    <section class="ajakan">
+      <h2>Mari berkarya bersama</h2>
+      <a class="tombol terang" href="mailto:email@contoh.com">Hubungi saya</a>
+    </section>
+
+    <!-- ===== BAGIAN BAWAH ===== -->
+    <footer>© 2026 M. Farel Ali Lamsah</footer>
+
+    <!-- ===== ANIMASI ===== -->
+    <script src="script.js"></script>
+  </body>
+</html>
