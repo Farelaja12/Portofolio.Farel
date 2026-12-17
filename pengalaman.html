@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pengalaman - Farel</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+    <!-- ===== MENU (kalau diubah, ubah juga di semua halaman) ===== -->
+    <header>
+      <a class="logo" href="index.html">Farel<span>.</span></a>
+      <button aria-expanded="false" aria-label="Buka menu" class="menu" onclick="this.setAttribute('aria-expanded',document.querySelector('nav').classList.toggle('buka'))">☰</button>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a aria-current="page" href="pengalaman.html">Pengalaman</a>
+        <a href="web-design.html">Web Design</a>
+        <a href="photography.html">Photography</a>
+        <a href="video.html">Editing Video</a>
+        <a href="teknik-produksi.html">Teknik Produksi</a>
+      </nav>
+    </header>
+
+    <!-- ===== ISI HALAMAN ===== -->
+    <main>
+
+      <!-- BAGIAN ATAS: judul dan perkenalan -->
+      <section class="kepala">
+        <p class="label">Perjalanan</p>
+        <h1>Pengalaman</h1>
+        <p>Organisasi dan proyek yang pernah saya kerjakan.</p>
+      </section>
+      <section>
+        <h2>Organisasi</h2>
+        <ul class="waktu">
+
+          <!-- PENGALAMAN: MMTC Radio -->
+          <li>
+            <span>Divisi Teknik</span>
+            <h3>MMTC Radio</h3>
+            <p>Anggota tim IT.</p>
+          </li>
+        </ul>
+      </section>
+      <section>
+        <h2>Proyek kuliah dan pribadi</h2>
+        <ul class="waktu">
+
+          <!-- PENGALAMAN: Website Wisata Alam Sleman -->
+          <li>
+            <span>Web</span>
+            <h3>Website Wisata Alam Sleman</h3>
+            <p>Membuat website wisata dengan Joomla 5 dan SP Page Builder.</p>
+          </li>
+
+          <!-- PENGALAMAN: Money Tracker -->
+          <li>
+            <span>Interaksi Manusia &amp; Komputer</span>
+            <h3>Money Tracker</h3>
+            <p>Proyek kelompok: merumuskan fungsi pengguna dan sistem serta tipe interaksi dan antarmuka.</p>
+          </li>
+
+          <!-- PENGALAMAN: Aplikasi GoPay -->
+          <li>
+            <span>Evaluasi UI</span>
+            <h3>Aplikasi GoPay</h3>
+            <p>Proyek kelompok: evaluasi antarmuka dengan 10 heuristik Nielsen.</p>
+          </li>
+
+          <!-- PENGALAMAN: Dinas Perpustakaan dan Kearsipan Sleman -->
+          <li>
+            <span>Analisis Informasi</span>
+            <h3>Dinas Perpustakaan dan Kearsipan Sleman</h3>
+            <p>Tugas kelompok: kajian portofolio aset informasi, dengan peran menyusun rekomendasi dan peta jalan.</p>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- ===== KONTAK: ganti email@contoh.com dengan email Anda ===== -->
+    <section class="ajakan">
+      <h2>Mari berkarya bersama</h2>
+      <a class="tombol terang" href="mailto:email@contoh.com">Hubungi saya</a>
+    </section>
+
+    <!-- ===== BAGIAN BAWAH ===== -->
+    <footer>© 2026 M. Farel Ali Lamsah</footer>
+
+    <!-- ===== ANIMASI ===== -->
+    <script src="script.js"></script>
+  </body>
+</html>
