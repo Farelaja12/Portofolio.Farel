@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Web Design - Farel</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+    <!-- ===== MENU (kalau diubah, ubah juga di semua halaman) ===== -->
+    <header>
+      <a class="logo" href="index.html">Farel<span>.</span></a>
+      <button aria-expanded="false" aria-label="Buka menu" class="menu" onclick="this.setAttribute('aria-expanded',document.querySelector('nav').classList.toggle('buka'))">☰</button>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="pengalaman.html">Pengalaman</a>
+        <a aria-current="page" href="web-design.html">Web Design</a>
+        <a href="photography.html">Photography</a>
+        <a href="video.html">Editing Video</a>
+        <a href="teknik-produksi.html">Teknik Produksi</a>
+      </nav>
+    </header>
+
+    <!-- ===== ISI HALAMAN ===== -->
+    <main>
+
+      <!-- BAGIAN ATAS: judul dan perkenalan -->
+      <section class="kepala">
+        <p class="label">Karya</p>
+        <h1>Web Design</h1>
+        <p>Desain antarmuka dan website.</p>
+      </section>
+      <section class="grid">
+
+        <!-- KARTU 1: Wisata Alam Sleman -->
+        <article class="kartu">
+          <div class="media">Screenshot</div>
+          <div class="isi">
+            <span>Website</span>
+            <h3>Wisata Alam Sleman</h3>
+            <p>Dibuat dengan Joomla 5 dan SP Page Builder.</p>
+          </div>
+        </article>
+
+        <!-- KARTU 2: Desain Figma -->
+        <article class="kartu">
+          <div class="media">Screenshot</div>
+          <div class="isi">
+            <span>UI/UX</span>
+            <h3>Desain Figma</h3>
+            <p>Tulis nama proyek dan tautan Figma.</p>
+          </div>
+        </article>
+
+        <!-- KARTU 3: UI GoPay -->
+        <article class="kartu">
+          <div class="media">Screenshot</div>
+          <div class="isi">
+            <span>Evaluasi</span>
+            <h3>UI GoPay</h3>
+            <p>Tugas kelompok: 10 heuristik Nielsen.</p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- ===== KONTAK: ganti email@contoh.com dengan email Anda ===== -->
+    <section class="ajakan">
+      <h2>Mari berkarya bersama</h2>
+      <a class="tombol terang" href="mailto:email@contoh.com">Hubungi saya</a>
+    </section>
+
+    <!-- ===== BAGIAN BAWAH ===== -->
+    <footer>© 2026 M. Farel Ali Lamsah</footer>
+
+    <!-- ===== ANIMASI ===== -->
+    <script src="script.js"></script>
+  </body>
+</html>
