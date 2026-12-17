@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About Me - Farel</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+    <!-- ===== MENU (kalau diubah, ubah juga di semua halaman) ===== -->
+    <header>
+      <a class="logo" href="index.html">Farel<span>.</span></a>
+      <button aria-expanded="false" aria-label="Buka menu" class="menu" onclick="this.setAttribute('aria-expanded',document.querySelector('nav').classList.toggle('buka'))">☰</button>
+      <nav>
+        <a href="index.html">Home</a>
+        <a aria-current="page" href="about.html">About Me</a>
+        <a href="pengalaman.html">Pengalaman</a>
+        <a href="web-design.html">Web Design</a>
+        <a href="photography.html">Photography</a>
+        <a href="video.html">Editing Video</a>
+        <a href="teknik-produksi.html">Teknik Produksi</a>
+      </nav>
+    </header>
+
+    <!-- ===== ISI HALAMAN ===== -->
+    <main>
+
+      <!-- BAGIAN ATAS: judul dan perkenalan -->
+      <section class="kepala">
+        <p class="label">About Me</p>
+        <h1>Kenalan, yuk</h1>
+        <p>Halo, saya M. Farel Ali Lamsah, mahasiswa STMM Yogyakarta. Saya tertarik pada desain web, editing, dan teknik produksi.</p>
+      </section>
+      <section class="grid">
+
+        <!-- KARTU 1: STMM Yogyakarta -->
+        <article class="kartu">
+          <div class="isi">
+            <span>Pendidikan</span>
+            <h3>STMM Yogyakarta</h3>
+            <p>Tambahkan program studi dan tahun masuk.</p>
+          </div>
+        </article>
+
+        <!-- KARTU 2: MMTC Radio -->
+        <article class="kartu">
+          <div class="isi">
+            <span>Pengalaman</span>
+            <h3>MMTC Radio</h3>
+            <p>Anggota tim IT di divisi teknik.</p>
+          </div>
+        </article>
+
+        <!-- KARTU 3: Yang saya kerjakan -->
+        <article class="kartu">
+          <div class="isi">
+            <span>Keahlian</span>
+            <h3>Yang saya kerjakan</h3>
+            <p>Figma, Joomla 5, CSS dasar, editing.</p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- ===== KONTAK: ganti email@contoh.com dengan email Anda ===== -->
+    <section class="ajakan">
+      <h2>Mari berkarya bersama</h2>
+      <a class="tombol terang" href="mailto:email@contoh.com">Hubungi saya</a>
+    </section>
+
+    <!-- ===== BAGIAN BAWAH ===== -->
+    <footer>© 2026 M. Farel Ali Lamsah</footer>
+
+    <!-- ===== ANIMASI ===== -->
+    <script src="script.js"></script>
+  </body>
+</html>
